@@ -5,35 +5,31 @@ import About from './pages/About';
 import Contact from './pages/Contact';
 import Services from './pages/Services';
 import Product from './pages/Product';
+import './App.css';
 
 function App() {
   return (
     <>
       <nav>
-        <NavLink to="/" style={({ isActive }) => ({
-          color: isActive ? "red" : "black",
-          fontWeight: isActive ? "bold" : "normal",
-        })}>Home</NavLink>
+        <NavLink to="/" className={({ isActive }) =>
+          isActive ? "active" : ""
+        }>Home</NavLink>
         {" | "}
-        <NavLink to="/about" style={({ isActive }) => ({
-          color: isActive ? "red" : "black",
-          fontWeight: isActive ? "bold" : "normal",
-        })}>About</NavLink>
+        <NavLink to="/about" className={({ isActive }) =>
+          isActive ? "active" : ""
+        }>About</NavLink>
         {" | "}
-        <NavLink to="/contact" style={({ isActive }) => ({
-          color: isActive ? "red" : "black",
-          fontWeight: isActive ? "bold" : "normal",
-        })}>Contact</NavLink>
+        <NavLink to="/contact" className={({ isActive }) =>
+          isActive ? "active" : ""
+        }>Contact</NavLink>
         {" | "}
-        <NavLink to="/product" style={({ isActive }) => ({
-          color: isActive ? "red" : "black",
-          fontWeight: isActive ? "bold" : "normal",
-        })}>Product</NavLink>
+        <NavLink to="/product" className={({ isActive }) =>
+          isActive ? "active" : ""
+        }>Product</NavLink>
         {" | "}
-        <NavLink to="/services" style={({ isActive }) => ({
-          color: isActive ? "red" : "black",
-          fontWeight: isActive ? "bold" : "normal",
-        })}>Services</NavLink>
+        <NavLink to="/services" className={({ isActive }) =>
+          isActive ? "active" : ""
+        }>Services</NavLink>
       </nav>
       <Routes>
         <Route path="/" element={<Home />} />
