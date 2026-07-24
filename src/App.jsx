@@ -1,4 +1,4 @@
-import { Routes, Route, Link } from 'react-router-dom';
+import { Routes, Route, NavLink } from 'react-router-dom';
 
 import Home from './pages/Home';
 import About from './pages/About';
@@ -9,26 +9,41 @@ import Product from './pages/Product';
 function App() {
   return (
     <>
-    <nav>
-      <Link to="/">Home</Link>
-      {" | "}
-      <Link to="/about">About</Link>
-       {" | "}
-      <Link to="/contact">Contact</Link>
-       {" | "}
-      <Link to="/product">Product</Link>
-       {" | "}
-      <Link to="/services">Services</Link>
-    </nav>
-    <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/about" element={<About />} />
-      <Route path="/contact" element={<Contact />} />
-      <Route path="/product" element={<Product />} />
-      <Route path="/services" element={<Services />} />
-    </Routes>
+      <nav>
+        <NavLink to="/" style={({ isActive }) => ({
+          color: isActive ? "red" : "black",
+          fontWeight: isActive ? "bold" : "normal",
+        })}>Home</NavLink>
+        {" | "}
+        <NavLink to="/about" style={({ isActive }) => ({
+          color: isActive ? "red" : "black",
+          fontWeight: isActive ? "bold" : "normal",
+        })}>About</NavLink>
+        {" | "}
+        <NavLink to="/contact" style={({ isActive }) => ({
+          color: isActive ? "red" : "black",
+          fontWeight: isActive ? "bold" : "normal",
+        })}>Contact</NavLink>
+        {" | "}
+        <NavLink to="/product" style={({ isActive }) => ({
+          color: isActive ? "red" : "black",
+          fontWeight: isActive ? "bold" : "normal",
+        })}>Product</NavLink>
+        {" | "}
+        <NavLink to="/services" style={({ isActive }) => ({
+          color: isActive ? "red" : "black",
+          fontWeight: isActive ? "bold" : "normal",
+        })}>Services</NavLink>
+      </nav>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/product" element={<Product />} />
+        <Route path="/services" element={<Services />} />
+      </Routes>
     </>
-    
+
   )
 }
 
