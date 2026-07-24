@@ -13,23 +13,23 @@ function App() {
       <nav>
         <NavLink to="/" className={({ isActive }) =>
           isActive ? "active" : ""
-        }>Home</NavLink>
+        }> 🏠 Home</NavLink>
         {" | "}
         <NavLink to="/about" className={({ isActive }) =>
           isActive ? "active" : ""
-        }>About</NavLink>
+        }> 📞About</NavLink>
         {" | "}
         <NavLink to="/contact" className={({ isActive }) =>
           isActive ? "active" : ""
-        }>Contact</NavLink>
+        }>📞 Contact</NavLink>
         {" | "}
         <NavLink to="/product" className={({ isActive }) =>
           isActive ? "active" : ""
-        }>Product</NavLink>
+        }>📦 Product</NavLink>
         {" | "}
         <NavLink to="/services" className={({ isActive }) =>
           isActive ? "active" : ""
-        }>Services</NavLink>
+        }> 📞Services</NavLink>
       </nav>
       <Routes>
         <Route path="/" element={<Home />} />
